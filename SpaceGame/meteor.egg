@@ -1,0 +1,52 @@
+<CoordinateSystem> { Z-up }
+
+<Comment> { 3D Smiley Base Model - Texture Ready }
+
+<Group> smiley_base {
+  <VertexPool> head {
+    # Основа головы (сфера)
+    # Вершины передней части
+    <Vertex> 0 { 0.000 0.000 1.000 <Normal> { 0 0 1 } <UV> { 0.5 0.5 } }
+    <Vertex> 1 { 0.000 0.707 0.707 <Normal> { 0 0.707 0.707 } <UV> { 0.5 0.853 } }
+    <Vertex> 2 { 0.500 0.500 0.707 <Normal> { 0.5 0.5 0.707 } <UV> { 0.677 0.823 } }
+    <Vertex> 3 { 0.707 0.000 0.707 <Normal> { 0.707 0 0.707 } <UV> { 0.853 0.5 } }
+    <Vertex> 4 { 0.500 -0.500 0.707 <Normal> { 0.5 -0.5 0.707 } <UV> { 0.677 0.177 } }
+    <Vertex> 5 { 0.000 -0.707 0.707 <Normal> { 0 -0.707 0.707 } <UV> { 0.5 0.147 } }
+    <Vertex> 6 { -0.500 -0.500 0.707 <Normal> { -0.5 -0.5 0.707 } <UV> { 0.323 0.177 } }
+    <Vertex> 7 { -0.707 0.000 0.707 <Normal> { -0.707 0 0.707 } <UV> { 0.147 0.5 } }
+    <Vertex> 8 { -0.500 0.500 0.707 <Normal> { -0.5 0.5 0.707 } <UV> { 0.323 0.823 } }
+
+    # Вершины задней части
+    <Vertex> 9 { 0.000 0.000 -1.000 <Normal> { 0 0 -1 } <UV> { 0.5 0.5 } }
+    <Vertex> 10 { 0.000 0.707 -0.707 <Normal> { 0 0.707 -0.707 } <UV> { 0.5 0.853 } }
+    <Vertex> 11 { 0.500 0.500 -0.707 <Normal> { 0.5 0.5 -0.707 } <UV> { 0.677 0.823 } }
+    <Vertex> 12 { 0.707 0.000 -0.707 <Normal> { 0.707 0 -0.707 } <UV> { 0.853 0.5 } }
+    <Vertex> 13 { 0.500 -0.500 -0.707 <Normal> { 0.5 -0.5 -0.707 } <UV> { 0.677 0.177 } }
+    <Vertex> 14 { 0.000 -0.707 -0.707 <Normal> { 0 -0.707 -0.707 } <UV> { 0.5 0.147 } }
+    <Vertex> 15 { -0.500 -0.500 -0.707 <Normal> { -0.5 -0.5 -0.707 } <UV> { 0.323 0.177 } }
+    <Vertex> 16 { -0.707 0.000 -0.707 <Normal> { -0.707 0 -0.707 } <UV> { 0.147 0.5 } }
+    <Vertex> 17 { -0.500 0.500 -0.707 <Normal> { -0.5 0.5 -0.707 } <UV> { 0.323 0.823 } }
+  }
+
+  # Полигоны головы (сфера)
+  <Polygon> {
+    <TRef> { %default }
+    <VertexRef> { 0 1 2 <Ref> { head } }
+    <VertexRef> { 0 2 3 <Ref> { head } }
+    <VertexRef> { 0 3 4 <Ref> { head } }
+    <VertexRef> { 0 4 5 <Ref> { head } }
+    <VertexRef> { 0 5 6 <Ref> { head } }
+    <VertexRef> { 0 6 7 <Ref> { head } }
+    <VertexRef> { 0 7 8 <Ref> { head } }
+    <VertexRef> { 0 8 1 <Ref> { head } }
+
+    <VertexRef> { 9 10 11 <Ref> { head } }
+    <VertexRef> { 9 11 12 <Ref> { head } }
+    <VertexRef> { 9 12 13 <Ref> { head } }
+    <VertexRef> { 9 13 14 <Ref> { head } }
+    <VertexRef> { 9 14 15 <Ref> { head } }
+    <VertexRef> { 9 15 16 <Ref> { head } }
+    <VertexRef> { 9 16 17 <Ref> { head } }
+    <VertexRef> { 9 17 10 <Ref> { head } }
+  }
+}
